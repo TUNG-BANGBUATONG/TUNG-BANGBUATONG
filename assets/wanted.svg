@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="460" viewBox="0 0 360 460">
+<style>
+  .font { font-family: Impact, 'Haettenschweiler', 'Arial Narrow Bold', 'Arial Black', sans-serif; }
+  .poster { transform-box: fill-box; transform-origin: 50% 0; animation: swing 4s ease-in-out infinite alternate; }
+  @keyframes swing { from { transform: rotate(-2.5deg) } to { transform: rotate(2.5deg) } }
+  .star { fill: #fff; stroke: #000; stroke-width: 2.5; animation: flash 1s steps(1) infinite; }
+  @keyframes flash { 0% { fill: #fff } 50% { fill: #555 } }
+  .glow { animation: glow 2s ease-in-out infinite; }
+  @keyframes glow { 0%,100% { opacity: .35 } 50% { opacity: .9 } }
+  .pad { animation: pad 1.4s ease-in-out infinite; }
+  @keyframes pad { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-4px) } }
+</style>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f3e3c3"/><stop offset="1" stop-color="#d9bf8c"/>
+  </linearGradient>
+  <radialGradient id="spot" cx=".5" cy=".45" r=".6">
+    <stop offset="0" stop-color="#ff2e7e"/><stop offset="1" stop-color="#4a148c"/>
+  </radialGradient>
+  <symbol id="s" viewBox="-10 -10 20 20"><polygon points="0,-9 2.6,-3 9,-2.8 4,1.5 5.6,8 0,4.4 -5.6,8 -4,1.5 -9,-2.8 -2.6,-3"/></symbol>
+</defs>
+
+<circle cx="180" cy="14" r="7" fill="#c62828" stroke="#000" stroke-width="2"/>
+<g class="poster">
+  <rect x="20" y="10" width="320" height="440" fill="url(#paper)" stroke="#5d4037" stroke-width="4"/>
+  <text class="font" x="180" y="78" font-size="64" fill="#b71c1c" text-anchor="middle" letter-spacing="4">WANTED</text>
+
+  <!-- portrait -->
+  <rect x="60" y="96" width="240" height="200" fill="url(#spot)" stroke="#3e2723" stroke-width="4"/>
+  <circle class="glow" cx="180" cy="196" r="90" fill="#ffd166" opacity=".4"/>
+  <g fill="#120822">
+    <circle cx="180" cy="170" r="42"/>
+    <path d="M100 296 Q110 222 180 222 Q250 222 260 296 Z"/>
+  </g>
+  <rect x="138" y="160" width="84" height="18" rx="6" fill="#000" stroke="#ffd166" stroke-width="2"/>
+  <path d="M148 165 l10 0" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <!-- gamepad -->
+  <g class="pad" transform="translate(180 262)">
+    <rect x="-40" y="-14" width="80" height="30" rx="14" fill="#2b2b2b" stroke="#000" stroke-width="2"/>
+    <path d="M-26 1 h12 M-20 -5 v12" stroke="#fff" stroke-width="4"/>
+    <circle cx="18" cy="-2" r="4" fill="#3fbf5f"/><circle cx="28" cy="6" r="4" fill="#e53935"/>
+  </g>
+
+  <!-- wanted stars -->
+  <g>
+    <use href="#s" class="star" x="72"  y="306" width="36" height="36"/>
+    <use href="#s" class="star" x="116" y="306" width="36" height="36"/>
+    <use href="#s" class="star" x="160" y="306" width="36" height="36"/>
+    <use href="#s" class="star" x="204" y="306" width="36" height="36"/>
+    <use href="#s" class="star" x="248" y="306" width="36" height="36"/>
+  </g>
+
+  <text class="font" x="180" y="378" font-size="30" fill="#3e2723" text-anchor="middle">TUNG BANGBUATONG</text>
+  <text class="font" x="180" y="404" font-size="16" fill="#5d4037" text-anchor="middle" letter-spacing="2">FOR PLAYING TOO MUCH GTA</text>
+  <text class="font" x="180" y="434" font-size="22" fill="#2e7d32" text-anchor="middle">REWARD: $13,370,000</text>
+</g>
+</svg>
