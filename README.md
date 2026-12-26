@@ -23,26 +23,26 @@
 <td width="60%" valign="top">
 
 ```yaml
-player:
+
   name:       WITCHAWAT SUPAVANANIMIT (TUNG)
   class:      Web / Mobile App / Game Developer
   education:  KASETRTTART UNIVERSITY / DIGITAL SCIENCE AND TECHNOLOGY
   location:   Thailand 🇹🇭
-  faction:    Los Santos Coders
+  focus:      Web, Mobile App & Game Dev
   mission:    นั่นสิเมื่อไหร่จะมีแฟน
-  vehicle:    ⌨️ Mechanical Keyboard
-  ammo:       ☕ Coffee x ∞
+  gear:       💻 Laptop 
+  fuel:       ☕ Coffee & Gaming
 ```
 
 สวัสดีครับ 👋 ผมชื่อ **ตั้ง (Witchawat)** เป็นนักพัฒนาสาย **Web**, **Mobile App** และคนที่หลงใหลในโลกของ **เกม** 🎮
 ทั้งการเล่น การวิเคราะห์ระบบเกม และการลงมือพัฒนาโปรเจกต์จริงด้วยตัวเอง
 
-- 🌐 พัฒนา **Web Application** ทั้ง Frontend & Backend
+- 🌐 พัฒนา **Web Application** Frontend 
 - 📱 พัฒนา **Mobile App** สำหรับ iOS & Android
-- 🕹️ ชอบเกมแนว Open World / Action / Sandbox — โดยเฉพาะ **GTA**
+- 🕹️ ชอบเกมแนว Open World / Action / Sandbox 
 - 🛠️ กำลังศึกษาและต่อยอดด้าน Game Development & Game Design
 - 💬 คุยกับผมได้เรื่อง: Web Dev, Mobile App, เกม, Game Mechanics
-- ⚡ Fun fact: เข้า Los Santos มากกว่าเข้าห้องเรียน 😂
+- ⚡ Fun fact: เข้าเรียนทุกคาบไม่ทราบอะไรเลย 😂
 
 </td>
 <td width="40%" align="center" valign="middle">
