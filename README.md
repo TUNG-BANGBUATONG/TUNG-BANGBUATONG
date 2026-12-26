@@ -23,9 +23,9 @@
 <td width="60%" valign="top">
 
 ```yaml
-player:
-  name:      TUNG BANGBUATONG
-  class:     Gamer / Game Developer
+
+  name:      WITCHAWAT SUPAVANANIMIT
+  class:     Mobile app / Game Developer
   location:  Thailand 🇹🇭
   faction:   Los Santos Coders
   mission:   สร้างเกมของตัวเองให้สำเร็จ 🎯
