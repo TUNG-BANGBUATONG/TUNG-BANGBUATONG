@@ -35,16 +35,16 @@
   <text class="font pct" x="770" y="112" text-anchor="end">98%</text>
 </g>
 <g class="row" style="animation-delay:.25s">
-  <text class="font label" x="30" y="157">GAME DESIGN</text>
+  <text class="font label" x="30" y="157">WEB &amp; APP</text>
   <rect x="230" y="139" width="460" height="22" fill="#1f2a22" stroke="#000" stroke-width="2"/>
-  <rect class="bar" x="230" y="139" width="368" height="22" fill="#3a8dde" style="animation-delay:.5s"/>
-  <text class="font pct" x="770" y="157" text-anchor="end">80%</text>
+  <rect class="bar" x="230" y="139" width="391" height="22" fill="#3a8dde" style="animation-delay:.5s"/>
+  <text class="font pct" x="770" y="157" text-anchor="end">85%</text>
 </g>
 <g class="row" style="animation-delay:.4s">
-  <text class="font label" x="30" y="202">CODING</text>
+  <text class="font label" x="30" y="202">GAME DEV</text>
   <rect x="230" y="184" width="460" height="22" fill="#1f2a22" stroke="#000" stroke-width="2"/>
-  <rect class="bar" x="230" y="184" width="345" height="22" fill="#f5c542" style="animation-delay:.7s"/>
-  <text class="font pct" x="770" y="202" text-anchor="end">75%</text>
+  <rect class="bar" x="230" y="184" width="368" height="22" fill="#f5c542" style="animation-delay:.7s"/>
+  <text class="font pct" x="770" y="202" text-anchor="end">80%</text>
 </g>
 <g class="row" style="animation-delay:.55s">
   <text class="font label" x="30" y="247">CREATIVITY</text>

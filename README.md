@@ -3,7 +3,7 @@
 <img src="./assets/header.svg" width="100%" alt="GTA style banner - TUNG BANGBUATONG"/>
 
 <a href="https://github.com/TUNG-BANGBUATONG">
-  <img src="https://readme-typing-svg.demolab.com?font=Anton&size=30&duration=2800&pause=800&color=F5C542&center=true&vCenter=true&width=700&lines=WELCOME+TO+LOS+SANTOS%2C+PLAYER+%F0%9F%8C%B4;I'M+TUNG+BANGBUATONG;GAMER+%F0%9F%8E%AE+%7C+GAME+DEV+%7C+CODER;NEW+MISSION+AVAILABLE...+%F0%9F%93%8D" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Anton&size=30&duration=2800&pause=800&color=F5C542&center=true&vCenter=true&width=700&lines=WELCOME+TO+LOS+SANTOS%2C+PLAYER+%F0%9F%8C%B4;I'M+WITCHAWAT+(TUNG);WEB+%26+MOBILE+APP+DEV+%F0%9F%93%B1+%7C+GAME+DEV+%F0%9F%8E%AE;NEW+MISSION+AVAILABLE...+%F0%9F%93%8D" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -23,23 +23,25 @@
 <td width="60%" valign="top">
 
 ```yaml
-
-  name:      WITCHAWAT SUPAVANANIMIT
-  class:     Mobile app / Game Developer
-  location:  Thailand 🇹🇭
-  faction:   Los Santos Coders
-  mission:   สร้างเกมของตัวเองให้สำเร็จ 🎯
-  vehicle:   ⌨️ Mechanical Keyboard
-  ammo:      ☕ Coffee x ∞
+player:
+  name:       WITCHAWAT SUPAVANANIMIT (TUNG)
+  class:      Web / Mobile App / Game Developer
+  education:  KASETRTTART UNIVERSITY / DIGITAL SCIENCE AND TECHNOLOGY
+  location:   Thailand 🇹🇭
+  faction:    Los Santos Coders
+  mission:    นั่นสิเมื่อไหร่จะมีแฟน
+  vehicle:    ⌨️ Mechanical Keyboard
+  ammo:       ☕ Coffee x ∞
 ```
 
-สวัสดีครับ 👋 ผมชื่อ **ตั้ง** เป็นคนที่หลงใหลในโลกของ **เกม** 🎮
-ทั้งการเล่น การวิเคราะห์ระบบเกม และการลงมือ **สร้างเกม** ด้วยตัวเอง
+สวัสดีครับ 👋 ผมชื่อ **ตั้ง (Witchawat)** เป็นนักพัฒนาสาย **Web**, **Mobile App** และคนที่หลงใหลในโลกของ **เกม** 🎮
+ทั้งการเล่น การวิเคราะห์ระบบเกม และการลงมือพัฒนาโปรเจกต์จริงด้วยตัวเอง
 
+- 🌐 พัฒนา **Web Application** ทั้ง Frontend & Backend
+- 📱 พัฒนา **Mobile App** สำหรับ iOS & Android
 - 🕹️ ชอบเกมแนว Open World / Action / Sandbox — โดยเฉพาะ **GTA**
-- 🛠️ กำลังศึกษา Game Development และ Game Design
-- 🌱 เรียนรู้สิ่งใหม่ ๆ ทุกวัน ทั้งโค้ด กราฟิก และ Gameplay
-- 💬 คุยกับผมได้เรื่อง: เกม, Game Mechanics, Coding
+- 🛠️ กำลังศึกษาและต่อยอดด้าน Game Development & Game Design
+- 💬 คุยกับผมได้เรื่อง: Web Dev, Mobile App, เกม, Game Mechanics
 - ⚡ Fun fact: เข้า Los Santos มากกว่าเข้าห้องเรียน 😂
 
 </td>
@@ -65,13 +67,17 @@
 
 <div align="center">
 
-**🎮 Game Engines & Tools**
+**🌐 Web & Mobile App**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,flutter,nodejs,tailwind,firebase&perline=6" alt="web and mobile"/>
+
+**🎮 Game Engines & Design**
 
 <img src="https://skillicons.dev/icons?i=unity,unreal,godot,blender,ps,figma&perline=6" alt="game tools"/>
 
 **💻 Languages**
 
-<img src="https://skillicons.dev/icons?i=cs,cpp,python,lua,js,html,css&perline=7" alt="languages"/>
+<img src="https://skillicons.dev/icons?i=ts,js,dart,cs,cpp,python,html,css&perline=8" alt="languages"/>
 
 **🧰 Gear**
 
